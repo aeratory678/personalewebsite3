@@ -1,4 +1,8 @@
-
+:root {
+  --brand-space: 20px;
+  --brand-orange: #ff7a00;
+  --light-orange: #fff5ed;
+}
 .lora-coolfont {
   font-family: "Lora", serif;
   font-optical-sizing: auto;
@@ -6,6 +10,42 @@
   font-style: normal;
 }
 body {
-  background-color:aqua;
-  color:black;
+  background: radial-gradient(#f63,#3f8)
+}
+.main-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+.flex-layout {
+  display: flex;
+  justify-content: space-around;
+  margin-top: var(--brand-space);
+}
+.content-box {
+  background-color: blanchedalmond;
+  border-radius: 8px;
+  flex: 1;
+  margin: 10px;
+  padding: var(--brand-space);
+}
+header {
+  background-color: var(--light-orange);
+  padding: 15px 30px;
+  border-bottom: 3px solid var(--brand-orange);
+  text-align: right;
+}
+header nav a {
+  color: #333333;
+  text-decoration: none;
+  font-weight: bold;
+  margin-left: 20px;
+  transition: color 0.3s ease;
+}
+header nav a:hover {
+  color: var(--brand-orange);
+}
+footer {
+  background-color: #fff;
+  color: #ffffff;
+  
 }
